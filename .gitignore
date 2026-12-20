@@ -1,0 +1,39 @@
+# Godot
+.godot/
+export_presets.cfg
+*.translation
+mono_crash.*.json
+
+# .NET
+bin/
+obj/
+*.user
+*.suo
+.vs/
+.idea/
+TestResults/
+*.binlog
+
+# Sprite baking (generated)
+art/td2d/build/
+art/td2d/history/
+art/td2d/.td2d/cache/
+art/td2d/.td2d/tmp/
+
+# Blender backups
+*.blend1
+*.blend2
+
+# Secrets and local configuration
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+
+# OS and editor noise
+Thumbs.db
+desktop.ini
+.DS_Store
+*.swp
+*.log
